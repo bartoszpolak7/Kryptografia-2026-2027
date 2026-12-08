@@ -30,12 +30,15 @@ Prowadzący: dr Piotr Czarnik, mgr Bartosz Grygielski
 - [Lista 6](Lista%206)
 - [Lista 7](Lista%207)
 - [Lista 8](Lista%208)
+- [Lista 9](Lista%209)
 
 ## Lista wykładów
 
 - [Wykład 1 ](Kryptografia_1.pdf)
 - [Wykład 2 ](Kryptografia_2.pdf)
 - [Wykład 3 ](Kryptografia_3.pdf)
+- [Wykład 4 ](Kryptografia_4.pdf)
+- [Wykład 5 ](Kryptografia_5.pdf)
 - [Uzupełnienie matematyczne 1](Kryptografia___uzupełnienie_matematyczne_1.pdf)
 - [Uzupełnienie matematyczne 2](Kryptografia___uzupełnienie_matematyczne_2.pdf)
 - [Uzupełnienie matematyczne 3](Kryptografia___uzupełnienie_matematyczne_3.pdf)
